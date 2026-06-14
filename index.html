@@ -58,6 +58,18 @@
     .skill-card { background: var(--bg-light); padding: 20px; border-radius: 8px; border-left: 4px solid var(--primary); }
     .skill-card h3 { font-size: 0.95rem; margin-bottom: 8px; color: var(--primary); }
     .skill-card p { font-size: 0.875rem; color: var(--text-gray); }
+
+    #usecases { background: var(--bg-light); }
+    .usecase { margin-bottom: 48px; }
+    .usecase h3 { font-size: 1.25rem; margin-bottom: 16px; }
+    .comparison { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+    .before, .after { flex: 1; min-width: 250px; padding: 20px; border-radius: 8px; }
+    .before { background: #fef2f2; border-left: 4px solid #dc2626; }
+    .after { background: #f0fdf4; border-left: 4px solid #16a34a; }
+    .comparison h4 { font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 8px; }
+    .comparison p { font-size: 0.95rem; }
+    .comparison .time { display: block; margin-top: 8px; font-size: 0.8rem; color: var(--text-gray); font-style: italic; }
+    .arrow { font-size: 2rem; color: var(--text-gray); }
   </style>
 </head>
 <body>
@@ -158,6 +170,43 @@
         <div class="skill-card">
           <h3>verification-before-completion</h3>
           <p>完成前に検証</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Use Cases Section -->
+  <section id="usecases">
+    <div class="container">
+      <h2 class="section-title">実際のユースケース</h2>
+
+      <div class="usecase">
+        <h3>ケース1: 新機能追加</h3>
+        <div class="comparison">
+          <div class="before">
+            <h4>Before</h4>
+            <p>要件定義 → 設計 → 実装 → レビュー...<br><span class="time">数日〜数週間</span></p>
+          </div>
+          <div class="arrow">→</div>
+          <div class="after">
+            <h4>After</h4>
+            <p>brainstormingで需求 → writing-plansで計画 → 実装 → 自動テスト...<br><span class="time">数日以内</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="usecase">
+        <h3>ケース2: デバッグ</h3>
+        <div class="comparison">
+          <div class="before">
+            <h4>Before</h4>
+            <p>ログ読んで、原因推測して、修正して、リグレッション...<br><span class="time">数時間〜数日</span></p>
+          </div>
+          <div class="arrow">→</div>
+          <div class="after">
+            <h4>After</h4>
+            <p>systematic-debuggingで体系的に、特定 → 修正 → 検証<br><span class="time">数十分〜数時間</span></p>
+          </div>
         </div>
       </div>
     </div>
