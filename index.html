@@ -78,6 +78,17 @@
     .step-content h3 { font-size: 1.1rem; margin-bottom: 8px; }
     .step-content p { color: var(--text-gray); }
     .step-content code { background: var(--bg-light); padding: 2px 6px; border-radius: 4px; font-size: 0.875rem; }
+
+    #summary { background: var(--primary); color: white; }
+    #summary .section-title { color: white; }
+    .summary-content { max-width: 600px; margin: 0 auto; text-align: center; }
+    .summary-content p { margin-bottom: 16px; font-size: 1.1rem; }
+    .summary-content h3 { margin-top: 32px; margin-bottom: 16px; font-size: 1.25rem; }
+    .next-steps { list-style: none; text-align: left; display: inline-block; }
+    .next-steps li { margin-bottom: 12px; padding-left: 24px; position: relative; }
+    .next-steps li::before { content: "→"; position: absolute; left: 0; }
+    .next-steps a { color: var(--accent-secondary); }
+    footer { background: var(--text-dark); color: white; text-align: center; padding: 24px 0; font-size: 0.875rem; }
   </style>
 </head>
 <body>
@@ -251,5 +262,29 @@
       </div>
     </div>
   </section>
+
+  <section id="summary">
+    <div class="container">
+      <h2 class="section-title">まとめ</h2>
+      <div class="summary-content">
+        <p>Superpowers は、AI驅動開発のためのスキルフレームワークです。</p>
+        <p>brainstorming → writing-plans → systematic-debugging → verification-before-completion...</p>
+        <p>これらのスキルを組み合わせることで、開発ワークフローが大幅に改善されます。</p>
+
+        <h3>次のアクション</h3>
+        <ul class="next-steps">
+          <li><a href="https://github.com/obra/superpowers">GitHub で Superpowers をチェック</a></li>
+          <li><a href="https://docs.anthropic.com/claude-code">Claude Code ドキュメントを読む</a></li>
+          <li>今日のセミナーで学んだことを試してみる</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Superpowers 紹介ページ | 社内AIセミナー用</p>
+    </div>
+  </footer>
 </body>
 </html>
