@@ -43,6 +43,13 @@
       transition: transform 0.2s, background 0.2s;
     }
     .cta-button:hover { background: var(--accent-secondary); transform: translateY(-2px); }
+
+    #problems { background: var(--bg-light); }
+    .section-title { text-align: center; font-size: 2rem; margin-bottom: 48px; }
+    .problem-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; }
+    .problem-item { background: var(--bg-white); padding: 24px; border-radius: 12px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+    .problem-icon { font-size: 2.5rem; display: block; margin-bottom: 12px; }
+    .problem-item h3 { font-size: 1rem; font-weight: 500; }
   </style>
 </head>
 <body>
@@ -52,6 +59,35 @@
     <h2>開発ワークフローが変わる</h2>
     <p>AI驅動開発のはじめ方</p>
     <a href="https://github.com/obra/superpowers" class="cta-button"> скачать试用</a>
+  </section>
+
+  <!-- Problems Section -->
+  <section id="problems">
+    <div class="container">
+      <h2 class="section-title">開発者のよくある悩み</h2>
+      <div class="problem-grid">
+        <div class="problem-item">
+          <span class="problem-icon">🚧</span>
+          <h3>どこから始めたらいいかわからない</h3>
+        </div>
+        <div class="problem-item">
+          <span class="problem-icon">🐛</span>
+          <h3>デバッグに時間がかかる</h3>
+        </div>
+        <div class="problem-item">
+          <span class="problem-icon">📝</span>
+          <h3>ドキュメントを書くのが面倒</h3>
+        </div>
+        <div class="problem-item">
+          <span class="problem-icon">🔄</span>
+          <h3>リファクタリングのリスクが怖い</h3>
+        </div>
+        <div class="problem-item">
+          <span class="problem-icon">🧪</span>
+          <h3>テスト書く時間が足りない</h3>
+        </div>
+      </div>
+    </div>
   </section>
 </body>
 </html>
