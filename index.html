@@ -89,6 +89,16 @@
     .next-steps li::before { content: "→"; position: absolute; left: 0; }
     .next-steps a { color: var(--accent-secondary); }
     footer { background: var(--text-dark); color: white; text-align: center; padding: 24px 0; font-size: 0.875rem; }
+
+    /* Responsive Styles */
+    @media (max-width: 768px) {
+      #hero h1 { font-size: 1.75rem; }
+      #hero h2 { font-size: 2rem; }
+      section { padding: 60px 0; }
+      .problem-grid { grid-template-columns: 1fr; }
+      .comparison { flex-direction: column; }
+      .arrow { transform: rotate(90deg); }
+    }
   </style>
 </head>
 <body>
