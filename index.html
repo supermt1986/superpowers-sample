@@ -70,6 +70,14 @@
     .comparison p { font-size: 0.95rem; }
     .comparison .time { display: block; margin-top: 8px; font-size: 0.8rem; color: var(--text-gray); font-style: italic; }
     .arrow { font-size: 2rem; color: var(--text-gray); }
+
+    #quickstart { background: var(--bg-white); }
+    .steps { max-width: 600px; margin: 0 auto; }
+    .step { display: flex; gap: 20px; margin-bottom: 24px; }
+    .step-number { width: 40px; height: 40px; background: var(--primary); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0; }
+    .step-content h3 { font-size: 1.1rem; margin-bottom: 8px; }
+    .step-content p { color: var(--text-gray); }
+    .step-content code { background: var(--bg-light); padding: 2px 6px; border-radius: 4px; font-size: 0.875rem; }
   </style>
 </head>
 <body>
@@ -206,6 +214,38 @@
           <div class="after">
             <h4>After</h4>
             <p>systematic-debuggingで体系的に、特定 → 修正 → 検証<br><span class="time">数十分〜数時間</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quickstart Section -->
+  <section id="quickstart">
+    <div class="container">
+      <h2 class="section-title">クイックスタート</h2>
+
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h3>Claude Code をインストール</h3>
+            <p>Mac: <code>brew install claude-code</code><br>
+            Linux: <code>curl -1sLF 'https://claude.com/install.sh' | bash</code></p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h3>Superpowers をクローン</h3>
+            <p><code>git clone https://github.com/obra/superpowers.git</code></p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h3>設定ファイルを配置</h3>
+            <p><code>cp superpowers/example.settings.json ~/.claude/settings.json</code></p>
           </div>
         </div>
       </div>
