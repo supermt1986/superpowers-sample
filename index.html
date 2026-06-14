@@ -50,6 +50,14 @@
     .problem-item { background: var(--bg-white); padding: 24px; border-radius: 12px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
     .problem-icon { font-size: 2.5rem; display: block; margin-bottom: 12px; }
     .problem-item h3 { font-size: 1rem; font-weight: 500; }
+
+    #solution { background: var(--bg-white); }
+    .architecture-diagram { margin-bottom: 48px; text-align: center; }
+    .architecture-diagram svg { max-width: 100%; height: auto; }
+    .skill-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; }
+    .skill-card { background: var(--bg-light); padding: 20px; border-radius: 8px; border-left: 4px solid var(--primary); }
+    .skill-card h3 { font-size: 0.95rem; margin-bottom: 8px; color: var(--primary); }
+    .skill-card p { font-size: 0.875rem; color: var(--text-gray); }
   </style>
 </head>
 <body>
@@ -85,6 +93,71 @@
         <div class="problem-item">
           <span class="problem-icon">🧪</span>
           <h3>テスト書く時間が足りない</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Solution Section -->
+  <section id="solution">
+    <div class="container">
+      <h2 class="section-title">Superpowers の解決策</h2>
+
+      <!-- アーキテクチャ図（SVG） -->
+      <div class="architecture-diagram">
+        <svg viewBox="0 0 800 300" xmlns="http://www.w3.org/2000/svg">
+          <!--  boxes -->
+          <rect x="20" y="120" width="120" height="60" rx="8" fill="#2563eb"/>
+          <text x="80" y="155" text-anchor="middle" fill="white" font-size="12">需求入力</text>
+
+          <rect x="180" y="120" width="120" height="60" rx="8" fill="#7c3aed"/>
+          <text x="240" y="155" text-anchor="middle" fill="white" font-size="12">brainstorming</text>
+
+          <rect x="340" y="120" width="120" height="60" rx="8" fill="#059669"/>
+          <text x="400" y="155" text-anchor="middle" fill="white" font-size="12">writing-plans</text>
+
+          <rect x="500" y="120" width="120" height="60" rx="8" fill="#ea580c"/>
+          <text x="560" y="155" text-anchor="middle" fill="white" font-size="12">実装</text>
+
+          <rect x="660" y="120" width="120" height="60" rx="8" fill="#dc2626"/>
+          <text x="720" y="155" text-anchor="middle" fill="white" font-size="12">検証</text>
+
+          <!-- arrows -->
+          <line x1="140" y1="150" x2="180" y2="150" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+          <line x1="300" y1="150" x2="340" y2="150" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+          <line x1="460" y1="150" x2="500" y2="150" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+          <line x1="620" y1="150" x2="660" y2="150" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+
+          <!-- arrow marker definition -->
+          <defs>
+            <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+              <path d="M0,0 L0,6 L9,3 z" fill="#94a3b8"/>
+            </marker>
+          </defs>
+        </svg>
+      </div>
+
+      <!-- コアスキルカード -->
+      <div class="skill-cards">
+        <div class="skill-card">
+          <h3>brainstorming</h3>
+          <p>需求を聞いて、的设计を描く</p>
+        </div>
+        <div class="skill-card">
+          <h3>writing-plans</h3>
+          <p>計画を作成して、実装に落とし込む</p>
+        </div>
+        <div class="skill-card">
+          <h3>systematic-debugging</h3>
+          <p>体系的に問題を切り分ける</p>
+        </div>
+        <div class="skill-card">
+          <h3>test-driven-development</h3>
+          <p>テストファーストで実装</p>
+        </div>
+        <div class="skill-card">
+          <h3>verification-before-completion</h3>
+          <p>完成前に検証</p>
         </div>
       </div>
     </div>
